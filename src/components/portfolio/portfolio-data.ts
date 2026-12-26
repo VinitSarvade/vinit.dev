@@ -47,7 +47,6 @@ const EXPERIENCE: readonly ExperienceEntry[] = [
       "Moved authentication to Supabase Auth, and wrote a type-safe wrapper for Next.js API routes that reduced runtime errors across the codebase.",
       "Worked day to day with climate specialists to turn their models and data into features people could use.",
     ],
-    note: "Contract work, with a break from October 2025 until a part-time return in March 2026.",
   },
   {
     role: "Senior Frontend Engineer",
