@@ -52,7 +52,7 @@ const EXPERIENCE: readonly ExperienceEntry[] = [
     role: "Senior Frontend Engineer",
     company: "Voicemod",
     location: "Remote",
-    period: "June 2023 - Dec 2023",
+    period: "Jun 2023 - Dec 2023",
     summary: "Voicemod is a real-time voice changer for gamers and streamers.",
     description: [
       "Built the gift-a-subscription feature, which opened a new revenue stream.",
@@ -64,7 +64,7 @@ const EXPERIENCE: readonly ExperienceEntry[] = [
     role: "Founding Engineer",
     company: "Flurn",
     location: "Bangalore, India",
-    period: "June 2021 - Feb 2023",
+    period: "Jun 2021 - Feb 2023",
     summary: "Flurn was an early-stage startup where I was the founding engineer.",
     description: [
       "Chose and set up the initial stack, built the MVP, and kept iterating on user feedback until we found product-market fit a few months in.",
@@ -77,7 +77,7 @@ const EXPERIENCE: readonly ExperienceEntry[] = [
     role: "Full Stack Developer",
     company: "Betterworks",
     location: "Remote",
-    period: "July 2020 - May 2021",
+    period: "Jul 2020 - May 2021",
     summary: "Betterworks Engage is an employee engagement platform: surveys, feedback, and analytics on top of them.",
     description: [
       "Built interactive analytics dashboards in React that turned raw survey data into something managers could act on.",
@@ -90,13 +90,13 @@ const EXPERIENCE: readonly ExperienceEntry[] = [
     role: "Senior Software Engineer",
     company: "Furlenco",
     location: "Bangalore, India",
-    period: "April 2018 - July 2020",
+    period: "Apr 2018 - Jul 2020",
     summary: "Furlenco runs a high-traffic e-commerce storefront. I worked across the storefront and the services behind it.",
     description: [
       "Led the storefront redesign and set up a component design system in React and styled-components.",
       "Migrated the storefront from a single-page app to server-rendered React, which cut load times by 30%. SEO work on top brought at least 20% more organic search traffic.",
       "Introduced TypeScript, code review, CI/CD, and automated testing to the team.",
-      "Owned the payments microservices, the API gateway, and a Rails catalog service with Sidekiq, along with their pipelines and deployment scripts.",
+      "Owned the payments microservices, the API gateway, and a Rails catalogue service with Sidekiq, along with their pipelines and deployment scripts.",
       "Mentored junior engineers on both front-end and back-end work.",
     ],
     note: "I joined as a software engineer and was promoted to senior in April 2019.",
@@ -105,7 +105,7 @@ const EXPERIENCE: readonly ExperienceEntry[] = [
     role: "Software Engineer",
     company: "HolidayIQ",
     location: "Bangalore, India",
-    period: "Oct 2017 - April 2018",
+    period: "Oct 2017 - Apr 2018",
     summary: "HolidayIQ is a travel reviews and planning site.",
     description: [
       "Built web interfaces for International Destinations, the community platform, and the Video Stories microsite.",
@@ -140,15 +140,15 @@ const PROJECTS: readonly Project[] = [
   {
     title: "Smart Buy",
     desc: "Uses AI to analyse a product, lay out the pros and cons, and suggest whether it fits what you need.",
-    tech: ["Next.js", "TypeScript", "AI SDK", "TailwindCSS"],
+    tech: ["Next.js", "TypeScript", "AI SDK", "Tailwind CSS"],
     github: "https://github.com/VinitSarvade/smart-buy",
     href: "https://smart-buy.vinit.dev",
     ai: true,
   },
   {
     title: "eStore",
-    desc: "A complete storefront with catalog, cart, and checkout. Built to explore server rendering and data fetching in Next.js.",
-    tech: ["Next.js", "React", "TypeScript", "TailwindCSS"],
+    desc: "A complete storefront with catalogue, cart, and checkout. Built to explore server rendering and data fetching in Next.js.",
+    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     github: "https://github.com/VinitSarvade/estore",
     href: "https://estore-next.vinit.dev",
   },
@@ -230,11 +230,11 @@ export const PORTFOLIO_DATA = {
     {
       category: "Frontend",
       items: [
-        "HTML & CSS", "CSS-in-JS", "TailwindCSS", "SASS/SCSS",
-        "React.js", "Next.js", "Tanstack Start", "AngularJS", "Angular",
+        "HTML & CSS", "CSS-in-JS", "Tailwind CSS", "SASS/SCSS",
+        "React.js", "Next.js", "TanStack Start", "AngularJS", "Angular",
         "Vue", "React Query", "Redux", "styled-components", "Zustand",
-        "Shadcn components", "Astro", "HTMX", "Alpine.js",
-        "SSR (Server Side Rendering)", "WebSockets", "Vite", "Webpack", "CDN",
+        "shadcn/ui", "Astro", "HTMX", "Alpine.js",
+        "SSR (Server-Side Rendering)", "WebSockets", "Vite", "Webpack", "CDN",
       ],
     },
     {
@@ -246,7 +246,7 @@ export const PORTFOLIO_DATA = {
     {
       category: "Backend",
       items: [
-        "TypeScript", "Golang", "Node.js", "Nest.js", "PHP", "Python",
+        "TypeScript", "Golang", "Node.js", "NestJS", "PHP", "Python",
         "Ruby on Rails", "GraphQL", "PostgreSQL", "MySQL", "MongoDB", "Redis",
         "Prisma", "Drizzle", "RabbitMQ", "Docker", "Kubernetes", "AWS",
       ],
@@ -262,21 +262,21 @@ export const PORTFOLIO_DATA = {
       category: "AI",
       items: [
         "AI Agents", "AI SDK", "AI tools",
-        "LangChain", "Vector Database", "Codex", "Claude Code",
+        "LangChain", "Vector databases", "Codex", "Claude Code",
       ],
     },
     {
       category: "Other",
       items: [
-        "SEO", "Agile Methodologies", "Team management",
-        "Project Management", "Electron", "electron-vite",
+        "SEO", "Agile methodologies", "Team management",
+        "Project management", "Electron", "electron-vite",
       ],
     },
   ],
   education: [
     {
       degree: "Master of Computer Applications",
-      school: "Gogte Institute Of Technology",
+      school: "Gogte Institute of Technology",
       period: "2016",
     },
     {
