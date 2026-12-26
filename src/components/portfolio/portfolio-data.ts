@@ -38,7 +38,7 @@ const EXPERIENCE: readonly ExperienceEntry[] = [
     role: "Principal Engineer",
     company: "Unibloom",
     location: "Remote",
-    period: "Jan 2024 - Sept 2025, Mar 2026",
+    period: "Jan 2024 - Mar 2026",
     summary: "Unibloom builds climate action planning software that helps companies plan and track carbon reductions.",
     description: [
       "Led development of the planning tool, where users set sustainability targets, link initiatives to them, see progress, and get the remaining gap calculated for them.",
@@ -47,7 +47,7 @@ const EXPERIENCE: readonly ExperienceEntry[] = [
       "Moved authentication to Supabase Auth, and wrote a type-safe wrapper for Next.js API routes that reduced runtime errors across the codebase.",
       "Worked day to day with climate specialists to turn their models and data into features people could use.",
     ],
-    note: "Contract work, including a short part-time return in March 2026.",
+    note: "Contract work, with a break from October 2025 until a part-time return in March 2026.",
   },
   {
     role: "Senior Frontend Engineer",
