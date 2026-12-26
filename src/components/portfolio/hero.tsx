@@ -69,7 +69,7 @@ export function Hero({
           ))}
         </h1>
         <p
-          className="hero-in mb-5 max-w-[30ch] font-display text-[clamp(1.2rem,2.1vw,1.5rem)] tracking-[-0.01em] text-text-2"
+          className="hero-in mb-5 max-w-[40ch] text-pretty font-display text-[clamp(1.2rem,2.1vw,1.5rem)] tracking-[-0.01em] text-text-2"
           style={{ "--d": ".25s" } as CSSProperties}
         >
           {after === undefined ? (

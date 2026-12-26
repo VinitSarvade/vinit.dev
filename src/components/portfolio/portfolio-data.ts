@@ -196,9 +196,9 @@ const PROJECTS: readonly Project[] = [
 export const PORTFOLIO_DATA = {
   profile: {
     name: "Vinit Sarvade",
-    role: "Full-stack engineer in Bangalore",
+    role: "Staff engineer, web and mobile",
     /** `{{years}}` is replaced with the computed years of experience. */
-    tagline: "I build fast, dependable products for web and mobile, end to end.",
+    tagline: "I build products end to end: the first architecture decision, the years of change that follow, and the team that carries them forward.",
     /** Phrase inside the tagline to set in the accent colour. */
     taglineHighlight: "end to end",
     availability: "Up for interesting problems",
@@ -314,7 +314,7 @@ export const PORTFOLIO_DATA = {
   ],
   /** `{{years}}` is replaced with the computed years of experience. The first paragraph is also the hero lead. */
   about: [
-    "I'm a staff engineer with {{years}} years of experience building web and mobile products, most recently at Zacco, where I lead the modernisation of IPview and the adoption of AI across the engineering team. Earlier I was principal engineer at Unibloom and the founding engineer at Flurn. I care as much about how software is built as about what gets built. In practice that has meant untangling legacy codebases, leading migrations, establishing design systems, and hiring and mentoring engineers. A healthy engineering culture is, to me, part of the job.",
+    "I'm a staff engineer at Zacco, leading the modernisation of IPview and the adoption of AI across the engineering team. Over {{years}} years I've worked on web and mobile products at every stage: as founding engineer at Flurn, where I hired and mentored a team of eight, and as principal engineer at Unibloom, where I built AI into the product itself. I care as much about how software is built as about what gets built.",
     "My work spans the whole stack: TypeScript, React, and Next.js on the front end; Go, Node.js, and Rails on the back end; React Native on mobile. Over the past two years much of it has involved AI in production, from retrieval-based assistants to simulation engines, along with the infrastructure that keeps them reliable.",
     "At Unibloom that meant designing a simulation engine that grew from a rule-based model into an AI-driven one, and a retrieval-based assistant over each customer's own plan. At Flurn it meant choosing the stack, shipping the MVP, and hiring the team of eight that took it to product-market fit.",
   ],
