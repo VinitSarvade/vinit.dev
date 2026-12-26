@@ -35,23 +35,10 @@ const EXPERIENCE: readonly ExperienceEntry[] = [
     ],
   },
   {
-    role: "Senior Software Engineer",
-    company: "CambAI",
-    location: "Remote",
-    period: "Oct 2025 - Jan 2026",
-    summary: "CambAI makes Camb Studio, a platform for dubbing and subtitling video with AI.",
-    description: [
-      "Built features for the studio in React, Node.js, and TypeScript, working closely with the multimedia editing tools.",
-      "Improved audio and video sync in the subtitle editor, which cut the time spent in dubbing and subtitling workflows by around 15 to 20%.",
-      "Rebuilt the editor's state management. A mix of Zustand, React Context, and duplicated components became one composition pattern with a single Zustand store, removing a lot of unnecessary re-renders.",
-      "Built screen translation for Savante, an Electron desktop app: draw a box anywhere on screen, OCR reads the text, and the transformed version appears instantly. Also moved the app to a current Electron build with electron-vite.",
-    ],
-  },
-  {
     role: "Principal Engineer",
     company: "Unibloom",
     location: "Remote",
-    period: "Jan 2024 - Sept 2025",
+    period: "Jan 2024 - Mar 2026",
     summary: "Unibloom builds climate action planning software that helps companies plan and track carbon reductions.",
     description: [
       "Led development of the planning tool, where users set sustainability targets, link initiatives to them, see progress, and get the remaining gap calculated for them.",
