@@ -215,7 +215,7 @@ export const PORTFOLIO_DATA = {
       },
       { name: "Email", icon: LuMail, url: "mailto:vinit.sarvade.08@gmail.com" },
     ],
-    resume: "/Vinit Sarvade - Resume.pdf",
+    resume: "https://rx.cv/vinit-sarvade/vinit-sarvade",
   },
   contact: {
     website: "vinit.dev",

@@ -58,7 +58,7 @@ src/
 1. **Fork & clone** the repo
 
 2. **Update personal info** in `src/components/portfolio/portfolio-data.ts` — this single file contains all the content:
-   - `profile` — name, role, tagline, availability, social links, résumé path
+   - `profile` — name, role, tagline, availability, social links, résumé link
    - `contact` — location, timezone, email, and the contact banner copy
    - `skills` — skill categories and items (icons live in `skill-icons.tsx`)
    - `experience` — work history, newest first; the first entry is shown as the current role. Add a `note` for footnotes such as an internship
