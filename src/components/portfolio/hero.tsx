@@ -1,5 +1,5 @@
 import { Fragment, type CSSProperties } from "react";
-import { LuFileText, LuMapPin } from "react-icons/lu";
+import { LuDownload, LuMapPin } from "react-icons/lu";
 import { cn } from "@/lib/utils";
 import type { Experience, Social } from "./portfolio-data";
 
@@ -88,12 +88,11 @@ export function Hero({
         <div className="hero-in flex flex-wrap items-center gap-2.5" style={{ "--d": ".45s" } as CSSProperties}>
           <a
             href={resume}
-            target="_blank"
-            rel="noopener noreferrer"
+            download
             className={cn(btn, "border-amber bg-amber text-amber-ink hover:text-amber-ink hover:brightness-108")}
           >
-            <LuFileText aria-hidden="true" className="size-4" />
-            View résumé
+            <LuDownload className="size-4" />
+            Download résumé
           </a>
           {socials.map((social) => (
             <a
