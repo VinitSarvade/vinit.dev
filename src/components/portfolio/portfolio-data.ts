@@ -198,9 +198,9 @@ export const PORTFOLIO_DATA = {
     name: "Vinit Sarvade",
     role: "Staff engineer, web and mobile",
     /** `{{years}}` is replaced with the computed years of experience. */
-    tagline: "I build products from the ground up and shape how they evolve long term.",
+    tagline: "I build products from the ground up and shape how they evolve over the long term.",
     /** Phrase inside the tagline to set in the accent colour. */
-    taglineHighlight: "evolve long term",
+    taglineHighlight: "evolve over the long term",
     availability: "Up for interesting problems",
     socials: [
       {
@@ -314,7 +314,7 @@ export const PORTFOLIO_DATA = {
   ],
   /** `{{years}}` is replaced with the computed years of experience. The first paragraph is also the hero lead. */
   about: [
-    "I'm a staff engineer at Zacco, where I'm building IPview into a one-stop shop for our clients to manage their intellectual property. I lead the platform's modernisation while shipping new features and helping our engineering team adopt AI. Over the past decade, I've built web and mobile products, hired and mentored a team of eight as Flurn's founding engineer, and built AI into Unibloom's product as principal engineer.",
+    "I'm a staff engineer at Zacco, where I'm building IPview into one place for our clients to manage their intellectual property. I lead the platform's modernisation while shipping new features and helping our engineering team adopt AI. Over the past decade, I've built web and mobile products, hired and mentored a team of eight as Flurn's founding engineer, and built AI into Unibloom's product as principal engineer.",
     "My work spans the whole stack: TypeScript, React, and Next.js on the front end; Go, Node.js, and Rails on the back end; React Native on mobile. Over the past two years much of it has involved AI in production, from retrieval-based assistants to simulation engines, along with the infrastructure that keeps them reliable.",
     "At Unibloom that meant designing a simulation engine that grew from a rule-based model into an AI-driven one, and a retrieval-based assistant over each customer's own plan. At Flurn it meant choosing the stack, shipping the MVP, and hiring the team of eight that took it to product-market fit.",
   ],
