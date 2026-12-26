@@ -2,9 +2,9 @@ import { ThemeToggle } from "./theme-toggle";
 
 const NAV = [
   ["#about", "About"],
-  ["#skills", "Skills"],
   ["#experience", "Experience"],
   ["#projects", "Projects"],
+  ["#skills", "Skills"],
 ] as const;
 
 export function TopBar() {

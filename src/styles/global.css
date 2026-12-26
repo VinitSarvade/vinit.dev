@@ -63,7 +63,7 @@
   --card-foreground: #151a20;
   --popover: #ffffff;
   --popover-foreground: #151a20;
-  --primary: #b8730d;
+  --primary: #8f5606;
   --primary-foreground: #ffffff;
   --secondary: #f5f6f8;
   --secondary-foreground: #151a20;
@@ -74,15 +74,15 @@
   --destructive: oklch(0.577 0.245 27.325);
   --border: #dadee4;
   --input: #dadee4;
-  --ring: #b8730d;
+  --ring: #8f5606;
 
   --panel-2: #f5f6f8;
   --line-2: #c4cad3;
   --text-2: #3e4650;
-  --amber: #b8730d;
-  --amber-2: #d4652a;
+  --amber: #8f5606;
+  --amber-2: #a8450f;
   --amber-ink: #ffffff;
-  --amber-soft: rgba(184, 115, 13, 0.12);
+  --amber-soft: rgba(143, 86, 6, 0.12);
   --glow: rgba(242, 169, 59, 0.3);
   --ok: #3e9a4e;
 }
@@ -126,6 +126,8 @@
   }
   html {
     scroll-behavior: smooth;
+    /* Keep anchored sections clear of the sticky top bar (h-14). */
+    scroll-padding-top: 4.5rem;
   }
   body {
     @apply bg-background text-foreground font-sans antialiased;

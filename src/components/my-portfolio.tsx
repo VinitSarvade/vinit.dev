@@ -46,6 +46,9 @@ export function MyPortfolio() {
             <AiWorkSection items={PORTFOLIO_DATA.aiWork} className="col-span-12 lg:col-span-5" />
           </div>
 
+          <ExperienceSection experience={experience} />
+          <ProjectsSection projects={PORTFOLIO_DATA.projects} />
+
           <SkillsSection skills={PORTFOLIO_DATA.skills} />
 
           <div className="grid grid-cols-12 gap-3.5">
@@ -55,9 +58,6 @@ export function MyPortfolio() {
               className="col-span-12 lg:col-span-8"
             />
           </div>
-
-          <ExperienceSection experience={experience} />
-          <ProjectsSection projects={PORTFOLIO_DATA.projects} />
 
           <ContactSection
             headline={contact.headline}

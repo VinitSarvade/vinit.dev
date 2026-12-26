@@ -16,11 +16,11 @@ export function ContactSection({ headline, blurb, email, linkedin }: ContactSect
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-[60px] -bottom-[80px] size-[220px] rounded-full bg-white/15"
+        className="pointer-events-none absolute -right-[60px] -bottom-[80px] size-[220px] rounded-full bg-white/10"
       />
       <h2
         id="contact-heading"
-        className="mb-4 flex items-center gap-2.5 font-mono text-[11.5px] font-medium uppercase tracking-[0.1em] opacity-75 before:size-1.5 before:shrink-0 before:rounded-[1px] before:bg-current before:content-[''] after:h-px after:flex-1 after:bg-current/30 after:content-['']"
+        className="mb-4 flex items-center gap-2.5 font-mono text-[11.5px] font-medium uppercase tracking-[0.1em] opacity-90 before:size-1.5 before:shrink-0 before:rounded-[1px] before:bg-current before:content-[''] after:h-px after:flex-1 after:bg-current/30 after:content-['']"
       >
         Contact
       </h2>

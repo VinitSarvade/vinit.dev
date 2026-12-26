@@ -1,5 +1,6 @@
 import { Fragment, type CSSProperties } from "react";
 import { LuDownload, LuMapPin } from "react-icons/lu";
+import { cn } from "@/lib/utils";
 import type { Experience, Social } from "./portfolio-data";
 
 interface HeroProps {
@@ -88,7 +89,7 @@ export function Hero({
           <a
             href={resume}
             download
-            className={`${btn} border-amber bg-amber text-amber-ink hover:text-amber-ink hover:brightness-108`}
+            className={cn(btn, "border-amber bg-amber text-amber-ink hover:text-amber-ink hover:brightness-108")}
           >
             <LuDownload className="size-4" />
             Download résumé
@@ -101,7 +102,7 @@ export function Hero({
               rel="noopener noreferrer"
               aria-label={social.name}
               title={social.name}
-              className={`${btn} w-10 justify-center px-0`}
+              className={cn(btn, "w-10 justify-center px-0")}
             >
               <social.icon aria-hidden="true" className="size-4 shrink-0" />
               <span className="sr-only">{social.name}</span>
