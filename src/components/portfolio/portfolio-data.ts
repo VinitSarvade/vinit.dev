@@ -38,7 +38,7 @@ const EXPERIENCE: readonly ExperienceEntry[] = [
     role: "Principal Engineer",
     company: "Unibloom",
     location: "Remote",
-    period: "Jan 2024 - Mar 2026",
+    period: "Jan 2024 - Sept 2025, Mar 2026",
     summary: "Unibloom builds climate action planning software that helps companies plan and track carbon reductions.",
     description: [
       "Led development of the planning tool, where users set sustainability targets, link initiatives to them, see progress, and get the remaining gap calculated for them.",
@@ -47,6 +47,7 @@ const EXPERIENCE: readonly ExperienceEntry[] = [
       "Moved authentication to Supabase Auth, and wrote a type-safe wrapper for Next.js API routes that reduced runtime errors across the codebase.",
       "Worked day to day with climate specialists to turn their models and data into features people could use.",
     ],
+    note: "Contract work, including a short part-time return in March 2026.",
   },
   {
     role: "Senior Frontend Engineer",
@@ -74,10 +75,10 @@ const EXPERIENCE: readonly ExperienceEntry[] = [
     ],
   },
   {
-    role: "Senior Software Engineer",
+    role: "Full Stack Developer",
     company: "Betterworks",
     location: "Remote",
-    period: "Aug 2020 - May 2021",
+    period: "July 2020 - May 2021",
     summary: "Betterworks Engage is an employee engagement platform: surveys, feedback, and analytics on top of them.",
     description: [
       "Built interactive analytics dashboards in React that turned raw survey data into something managers could act on.",
@@ -99,12 +100,13 @@ const EXPERIENCE: readonly ExperienceEntry[] = [
       "Owned the payments microservices, the API gateway, and a Rails catalog service with Sidekiq, along with their pipelines and deployment scripts.",
       "Mentored junior engineers on both front-end and back-end work.",
     ],
+    note: "I joined as a software engineer and was promoted to senior in April 2019.",
   },
   {
     role: "Software Engineer",
     company: "HolidayIQ",
     location: "Bangalore, India",
-    period: "Nov 2017 - April 2018",
+    period: "Oct 2017 - April 2018",
     summary: "HolidayIQ is a travel reviews and planning site.",
     description: [
       "Built web interfaces for International Destinations, the community platform, and the Video Stories microsite.",
@@ -200,7 +202,7 @@ export const PORTFOLIO_DATA = {
     tagline: "I build fast, dependable products for web and mobile, end to end.",
     /** Phrase inside the tagline to set in the accent colour. */
     taglineHighlight: "end to end",
-    availability: "Open to remote roles",
+    availability: "Up for interesting problems",
     socials: [
       {
         name: "GitHub",
@@ -221,9 +223,9 @@ export const PORTFOLIO_DATA = {
     location: "Bangalore, India",
     timezone: "UTC+5:30",
     email: "vinit.sarvade.08@gmail.com",
-    headline: "Want to work together?",
+    headline: "Working on something interesting?",
     blurb:
-      "I'm open to remote roles and interesting contract work. Email is the quickest way to reach me, and I reply promptly.",
+      "Always happy to hear about interesting problems. If you're building something you think I'd enjoy, say hello.",
   },
   skills: [
     {

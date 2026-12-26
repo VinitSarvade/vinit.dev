@@ -112,7 +112,7 @@ export function Hero({
       </div>
 
       <aside
-        aria-label="Current role and availability"
+        aria-label="Current role and location"
         className="hero-in relative rounded-xl border border-line/60 bg-panel/50 p-[18px] text-[13.5px] shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_24px_48px_-28px_rgba(0,0,0,0.6)] backdrop-blur-xl backdrop-saturate-150 dark:bg-panel/35"
         style={{ "--d": ".5s" } as CSSProperties}
       >
